@@ -42,27 +42,32 @@ export const Navbar = () => {
           
           <button 
             onClick={toggleMenu}
-            className="md:hidden flex items-center justify-center p-2 hover:bg-stone-50 rounded-lg transition-colors"
+            className="md:hidden relative z-60 flex items-center justify-center p-2 bg-primary-container/10 hover:bg-primary-container/20 rounded-lg transition-colors cursor-pointer"
+            aria-label="Toggle Menu"
           >
-            <span className="material-symbols-outlined text-3xl">{isOpen ? 'close' : 'menu'}</span>
+            <span className="material-symbols-outlined text-3xl font-light">{isOpen ? 'close' : 'menu'}</span>
           </button>
         </div>
       </div>
 
       {/* Mobile Drawer */}
-      <div className={`md:hidden fixed inset-0 z-40 bg-white/95 backdrop-blur-xl transition-all duration-500 transform ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-        <div className="flex flex-col items-center justify-center h-full space-y-10 p-8">
-          <Link onClick={toggleMenu} href="#home" className="text-3xl font-serif text-on-surface hover:text-primary-container transition-colors">Home</Link>
-          <Link onClick={toggleMenu} href="#gallery" className="text-3xl font-serif text-on-surface hover:text-primary-container transition-colors">Shop</Link>
-          <Link onClick={toggleMenu} href="#gallery" className="text-3xl font-serif text-on-surface hover:text-primary-container transition-colors">Gallery</Link>
-          <Link onClick={toggleMenu} href="#custom-order" className="text-3xl font-serif text-on-surface hover:text-primary-container transition-colors font-bold">Custom Order</Link>
-          <Link onClick={toggleMenu} href="#contact" className="text-3xl font-serif text-on-surface hover:text-primary-container transition-colors">Contact</Link>
+      <div 
+        className={`md:hidden fixed inset-0 z-40 bg-surface flex flex-col items-center justify-center transition-all duration-300 ease-in-out ${
+          isOpen ? 'opacity-100 pointer-events-auto scale-100' : 'opacity-0 pointer-events-none scale-95'
+        }`}
+      >
+        <div className="flex flex-col items-center justify-center space-y-8 w-full px-6">
+          <Link onClick={toggleMenu} href="#home" className="text-4xl font-headline font-black text-on-surface hover:text-primary-container transition-colors tracking-tight">Home</Link>
+          <Link onClick={toggleMenu} href="#gallery" className="text-4xl font-headline font-black text-on-surface hover:text-primary-container transition-colors tracking-tight">Shop</Link>
+          <Link onClick={toggleMenu} href="/gallery" className="text-4xl font-headline font-black text-on-surface hover:text-primary-container transition-colors tracking-tight">Gallery</Link>
+          <Link onClick={toggleMenu} href="#custom-order" className="text-4xl font-headline font-black text-primary-container hover:text-primary transition-colors tracking-tight">Custom Order</Link>
+          <Link onClick={toggleMenu} href="#contact" className="text-4xl font-headline font-black text-on-surface hover:text-primary-container transition-colors tracking-tight">Contact</Link>
           
-          <div className="pt-10 flex gap-8">
-            <a href="https://www.instagram.com/shaan_resin" className="p-4 bg-primary-container/10 rounded-full text-primary-container">
+          <div className="pt-12 flex gap-8">
+            <a href="https://www.instagram.com/shaan_resin" className="p-4 bg-primary-container/10 rounded-full text-primary-container border border-primary-container/20 shadow-sm cursor-pointer hover:bg-primary-container/20 transition-colors">
               <span className="material-symbols-outlined text-3xl">camera</span>
             </a>
-            <a href="https://wa.me/2349015868517" className="p-4 bg-primary-container/10 rounded-full text-primary-container">
+            <a href="https://wa.me/2349015868517" className="p-4 bg-primary-container/10 rounded-full text-primary-container border border-primary-container/20 shadow-sm cursor-pointer hover:bg-primary-container/20 transition-colors">
               <span className="material-symbols-outlined text-3xl">chat</span>
             </a>
           </div>

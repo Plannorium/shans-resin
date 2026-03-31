@@ -5,16 +5,24 @@ export const GalleryTeaser = () => {
   return (
     <section id="gallery" className="py-32 px-8 md:px-20 bg-surface">
       <div className="max-w-7xl mx-auto space-y-20">
-        <div className="flex justify-between items-end border-b border-primary/10 pb-12">
-          <div className="space-y-4">
-            <h2 className="text-4xl md:text-5xl font-headline leading-tight font-black uppercase tracking-tight">Signature <span className="italic text-primary-container">Pieces</span></h2>
-            <p className="text-on-surface-variant max-w-md font-body leading-relaxed font-bold">
+        <div className="border-b border-primary/10 pb-12 mb-12">
+          <div className="mb-8">
+            <h2 className="text-5xl md:text-6xl font-headline leading-none font-black uppercase tracking-tight text-on-surface">
+               SIGNATURE
+            </h2>
+            <h2 className="text-5xl md:text-6xl font-headline leading-none font-black uppercase tracking-tight italic text-primary-container">
+               PIECES
+            </h2>
+          </div>
+          <div className="flex flex-col md:flex-row md:items-end justify-between max-w-2xl relative">
+            <p className="text-on-surface-variant max-w-sm font-body leading-relaxed font-bold text-lg md:text-xl grow">
               Explore our curated selection of bespoke resin creations. Each piece is a unique dialogue between liquid glass and hand-placed elements.
             </p>
+            <a className="whitespace-nowrap font-label text-sm font-black transition-colors uppercase tracking-[0.3em] text-primary-container pb-0 md:pb-1 mt-6 md:mt-0 md:ml-6 cursor-pointer flex items-center justify-start md:justify-end gap-2 group/link self-start md:self-end" href="/gallery">
+              <span>GALLERY</span>
+              <span className="material-symbols-outlined text-xl group-hover/link:translate-x-2 transition-transform">arrow_forward</span>
+            </a>
           </div>
-          <a className="font-label text-sm font-black underline underline-offset-8 decoration-primary-container/30 hover:decoration-primary-container transition-colors uppercase tracking-[0.3em] text-primary-container pb-2 cursor-pointer" href="#gallery">
-            View Full Gallery
-          </a>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
