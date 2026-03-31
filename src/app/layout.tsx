@@ -16,14 +16,14 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Shaan’s Resin | Premium Handmade Resin Art & Custom Gifts",
-  description: "Custom-made resin keychains, frames, candles, and luxury personalized gifts by Shaan’s Resin. Making the ordinary, extraordinary.",
-  keywords: ["resin art", "custom gifts", "handmade resin", "personalized keychains", "luxury gifts", "epoxy resin", "Shaan's Resin"],
-  authors: [{ name: "rukky_shanono" }],
+  title: "Shaan’s Resin Art | Premium Custom Resin Gifts & Artisanal Decor",
+  description: "Bespoke handcrafted resin art by Shaan’s Resin. Discover unique personalized keychains, floral preservation frames, luxury home interior decor, and custom wedding souvenirs. Nigeria's finest resin artisan.",
+  keywords: ["premium resin art", "custom resin gifts Nigeria", "personalized keychains", "floral preservation", "handmade luxury gifts", "wedding souvenirs", "home interior decor", "shaan's Resin Art Work", "epoxy resin candles"],
+  authors: [{ name: "rukky_shaanono" }, { name: "Plannorium" }],
   openGraph: {
     title: "Shaan’s Resin | Premium Handmade Resin Art",
     description: "Bespoke resin art creations and custom gifts, handcrafted with gold leaf and premium materials.",
-    url: "https://shans-resin.com",
+    url: "https://shaans-resin.plannorium.com",
     siteName: "Shaan’s Resin",
     images: [
       {
